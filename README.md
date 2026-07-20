@@ -186,19 +186,6 @@ git clone https://github.com/your-username/Student-Academic-Record-Generator.git
 
 ---
 
-# Screenshots
-
-> Add screenshots here after uploading your project.
-
-* Login Screen
-* Main Menu
-* Record Creation
-* Grade Calculation
-* Student Report
-* Award List
-
----
-
 # About the Project
 
 This project was developed as the final Programming Fundamentals project. The objective was to design a complete academic record management system using only foundational C++ concepts. It demonstrates procedural programming, modular design, dynamic memory management, file handling, and algorithmic problem-solving while adhering to Programming Fundamentals constraints.
