@@ -1,0 +1,10 @@
+001 Active Saniya password Admin
+002 Active Amina user1234 Admin
+003 Active Iqbal 1234same Faculty
+004 Blocked Fatima 12345678 Faculty
+005 Blocked Surayyiah abcdefgh Faculty
+006 Active Haider qwertyui Faculty
+007 Active Maqbool 1234abcd Faculty
+008 Active Manzoor qwerty12 Faculty
+009 Active Noor tchr1234 Faculty
+010 Active Shehroz like0000 Faculty
