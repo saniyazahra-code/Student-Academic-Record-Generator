@@ -1,0 +1,39 @@
+==========================================================================================================
+Class Report                            
+==========================================================================================================
+Degree: BSENG | Session: F2022 | Semester: 8
+Students: 30 | Subjects: 4
+__________________________________________________________________________________________________________
+Student ID        SGPA      CGPA      Award
+__________________________________________________________________________________________________________
+BSENGF2022001     3.45      1.34      No Award
+BSENGF2022002     3.20      2.48      No Award
+BSENGF2022003     3.59      1.42      No Award
+BSENGF2022004     3.18      2.20      No Award
+BSENGF2022005     3.50      3.31      No Award
+BSENGF2022006     3.62      1.33      No Award
+BSENGF2022007     3.39      3.06      No Award
+BSENGF2022008     3.64      2.48      No Award
+BSENGF2022009     3.48      1.48      No Award
+BSENGF2022010     2.71      2.06      No Award
+BSENGF2022011     3.50      1.60      No Award
+BSENGF2022012     3.23      1.47      No Award
+BSENGF2022013     3.18      2.70      No Award
+BSENGF2022014     3.41      2.62      No Award
+BSENGF2022015     3.12      3.87      No Award
+BSENGF2022016     3.45      1.48      No Award
+BSENGF2022017     3.46      3.09      No Award
+BSENGF2022018     3.29      3.23      No Award
+BSENGF2022019     3.45      2.38      No Award
+BSENGF2022020     3.55      1.78      No Award
+BSENGF2022021     3.61      3.48      No Award
+BSENGF2022022     2.93      1.77      No Award
+BSENGF2022023     3.21      3.13      No Award
+BSENGF2022024     2.84      2.88      No Award
+BSENGF2022025     3.68      3.32      No Award
+BSENGF2022026     3.41      2.18      No Award
+BSENGF2022027     3.11      3.09      No Award
+BSENGF2022028     3.14      1.70      No Award
+BSENGF2022029     3.68      3.26      No Award
+BSENGF2022030     3.36      3.63      No Award
+==========================================================================================================

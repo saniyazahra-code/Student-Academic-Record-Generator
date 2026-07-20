@@ -1,0 +1,49 @@
+==========================================================================================================
+Class Report                            
+==========================================================================================================
+Degree: BSCS | Session: F2023 | Semester: 4
+Students: 40 | Subjects: 8
+__________________________________________________________________________________________________________
+Student ID        SGPA      CGPA      Award
+__________________________________________________________________________________________________________
+BSCSF2023001      3.38      2.41      No Award
+BSCSF2023002      3.39      3.82      No Award
+BSCSF2023003      3.45      3.13      No Award
+BSCSF2023004      3.05      3.02      No Award
+BSCSF2023005      3.05      1.61      No Award
+BSCSF2023006      3.43      1.72      No Award
+BSCSF2023007      3.50      2.45      No Award
+BSCSF2023008      3.50      1.74      No Award
+BSCSF2023009      3.29      1.68      No Award
+BSCSF2023010      3.18      1.65      No Award
+BSCSF2023011      3.37      3.11      No Award
+BSCSF2023012      3.13      1.63      No Award
+BSCSF2023013      3.41      1.71      No Award
+BSCSF2023014      3.57      2.46      No Award
+BSCSF2023015      3.20      1.65      No Award
+BSCSF2023016      3.26      3.08      No Award
+BSCSF2023017      3.61      2.48      No Award
+BSCSF2023018      3.07      3.72      No Award
+BSCSF2023019      3.07      1.61      No Award
+BSCSF2023020      3.57      1.76      No Award
+BSCSF2023021      3.63      3.89      No Award
+BSCSF2023022      3.58      3.88      No Award
+BSCSF2023023      3.37      1.70      No Award
+BSCSF2023024      3.45      2.43      No Award
+BSCSF2023025      3.28      1.68      No Award
+BSCSF2023026      3.67      3.20      No Award
+BSCSF2023027      3.43      3.13      No Award
+BSCSF2023028      3.20      3.06      No Award
+BSCSF2023029      3.13      2.34      No Award
+BSCSF2023030      3.70      2.50      No Award
+BSCSF2023031      3.57      3.17      No Award
+BSCSF2023032      3.67      1.79      No Award
+BSCSF2023033      3.14      3.75      No Award
+BSCSF2023034      3.18      3.76      No Award
+BSCSF2023035      3.26      1.67      No Award
+BSCSF2023036      3.26      2.38      No Award
+BSCSF2023037      3.28      3.79      No Award
+BSCSF2023038      3.32      2.39      No Award
+BSCSF2023039      3.32      2.39      No Award
+BSCSF2023040      3.41      3.12      No Award
+==========================================================================================================
